@@ -1,0 +1,49 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <title>Time Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h2>Time Tracker</h2>
+  <ul id="stats"></ul>
+  <script src="popup.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Time Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Chart.js for visualization -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h2>⏱ Time Tracker</h2>
+
+    <!-- Total time summary -->
+    <div class="summary">
+      <p><strong>Total Time Today:</strong> <span id="total-time">0 min</span></p>
+    </div>
+
+    <!-- Chart area -->
+    <canvas id="timeChart" width="250" height="250"></canvas>
+
+    <!-- Stats list -->
+    <h3>Top Websites</h3>
+    <ul id="stats"></ul>
+
+    <!-- Buttons -->
+    <div class="actions">
+      <button id="reset-btn">Reset</button>
+      <button id="refresh-btn">Refresh</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+

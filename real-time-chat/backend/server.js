@@ -48,7 +48,7 @@ io.on('connection', (socket) => {
     console.log('User disconnected:', socket.id);
     delete onlineUsers[socket.id];
     io.emit('updateUsers', Object.values(onlineUsers));
-  });
+  }); 
 });
 
 const PORT = 4000;
