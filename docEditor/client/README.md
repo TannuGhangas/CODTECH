@@ -11,222 +11,87 @@ DURATION: 4 WEEKS
 MENTOR: NEELA SANTOSH
 
 
-# Real-time Collaborative Document Editor
 
-A simple **real-time collaborative document editor** built with **React**, **React-Quill**, **Node.js**, **Express**, **Socket.IO**, and **MongoDB**. Multiple users can edit the same document simultaneously, see live updates, and autosave periodically.
+📝 Real-Time Doc Editor
 
----
+A real-time collaborative document editor built with React for the frontend and Node.js + Express + Socket.IO for the backend.
+Allows multiple users to edit the same document simultaneously with live updates, like a mini Google Docs.
 
-## 🚀 Features
-
-* Real-time collaborative editing using **WebSockets (Socket.IO)**.
-* Document autosave every 2 seconds.
-* Multiple documents support — users can switch by Document ID.
-* Shows **number of connected users** in real time.
-* Rich text editor using **React-Quill**:
-
-  * Bold, italic, underline, strike
-  * Lists, headers, blockquotes, code-block
-  * Text alignment, fonts, colors
-  * Links and images
-* Responsive and clean UI with light styling.
-* Built-in user connection status indicator (online/offline).
-
----
-
-## 🛠 Tech Stack
-
-**Frontend**
-
-* React 18
-* React-Quill (Quill.js)
-* Socket.IO Client
-* Tailwind / CSS for styling
-* FontAwesome for icons
-
-**Backend**
-
-* Node.js + Express
-* Socket.IO
-* MongoDB + Mongoose
-* dotenv for environment variables
-* CORS enabled
-
----
-
-## 📂 Project Structure
-
-```
+📂 Folder Structure
 docEditor/
-├─ client/               # React frontend
-│  ├─ src/
-│  │  ├─ App.jsx         # Main editor component
-│  │  ├─ App.css         # Custom styles
-│  │  └─ main.jsx        # React entry point
-│  └─ package.json
-│
-├─ server/               # Node.js + Socket.IO backend
-│  ├─ models/
-│  │  └─ Document.js     # MongoDB schema for documents
-│  ├─ server.js          # Express + Socket.IO server
-│  └─ package.json
-│
-└─ README.md
-```
+├── server/             # Backend (Node.js + Express + Socket.IO)
+│   ├── index.js        # Main server file
+│   ├── package.json
+├── client/             # Frontend (React)
+│   ├── src/
+│   │   ├── App.js      # Main React app
+│   │   ├── App.css     # Styling
+│   ├── package.json
 
----
+⚡ Features
 
-## ⚡ Installation
+Real-time collaborative editing using Socket.IO
 
-### 1. Clone the repository
+Auto-sync changes to all connected users instantly
 
-```bash
+Simple and clean React + CSS frontend
+
+REST API fallback to get the current document
+
+Easy to run locally
+
+🛠 Tech Stack
+Layer	Technology
+Frontend	React, CSS
+Backend	Node.js, Express
+Real-time	Socket.IO
+API	REST endpoints
+CORS	cors middleware
+🚀 Installation & Setup
+1. Clone the repo
 git clone <your-repo-url>
 cd docEditor
-```
 
-### 2. Setup Backend
-
-```bash
+2. Setup Backend
 cd server
 npm install
-```
+node index.js
 
-Create a `.env` file in `server/`:
 
-```
-PORT=4000
-MONGO_URI=mongodb://localhost:27017/realtime-docs
-```
+Server runs at http://localhost:4000
 
-Start the backend server:
-
-```bash
-npm start
-```
-
-Server will run on `http://localhost:4000`.
-
----
-
-### 3. Setup Frontend
-
-```bash
+3. Setup Frontend
 cd ../client
 npm install
-```
+npm start
 
-Create a `.env` file in `client/`:
 
-```
-VITE_SERVER_URL=http://localhost:4000
-```
+Frontend runs at http://localhost:3000
 
-Start the frontend:
+📝 Usage
 
-```bash
-npm run dev
-```
+Open the frontend in your browser: http://localhost:3000
 
-Open [http://localhost:5173](http://localhost:5173) to see the app.
+Start typing in the editor.
 
----
+Open the same URL in another tab or device — your changes appear in real time.
 
-## 📖 Usage
+📈 Future Enhancements
 
-1. Enter a **Document ID** (e.g., `my-doc-1`) and click **Load/Switch Document**.
-2. Start typing in the editor — all connected users will see updates in real time.
-3. The editor autosaves every 2 seconds.
-4. The **online users** indicator shows how many people are currently editing the same document.
+Add MongoDB for persistent storage
 
----
+Multiple document support with unique URLs
 
-## 📝 Backend API (Optional)
+Rich text editor (bold, italic, lists) using Quill.js
 
-* **Create/Get Document**
+User presence and typing indicators
 
-POST `/documents`
+Light/Dark mode toggle
 
-```json
-{
-  "id": "my-doc-1"
-}
-```
+⚠ Notes
 
-GET `/documents/:id` → returns document data.
+Any console errors mentioning chrome-extension:// are caused by browser extensions (e.g., QuillBot) and can be ignored.
 
-> The backend primarily uses **Socket.IO** for real-time editing, REST APIs are for document management if needed.
+🧑‍💻 Author
 
----
-
-## ⚙ Socket.IO Events
-
-| Event               | Description                                 |
-| ------------------- | ------------------------------------------- |
-| `get-document`      | Client requests a document by ID            |
-| `load-document`     | Server sends document contents to client    |
-| `send-changes`      | Client sends text changes (delta) to server |
-| `receive-changes`   | Server broadcasts changes to other clients  |
-| `save-document`     | Client autosaves document to DB             |
-| `user-count-update` | Server broadcasts current connected users   |
-
----
-
-## 🎨 Styling
-
-* The editor uses **React-Quill snow theme**.
-* Custom CSS (`App.css`) centers content, adds card-like layout, toolbar styling, and responsive design.
-* Optional icons (FontAwesome) for user count, autosave, and editor header.
-
----
-
-## 💡 Notes / Known Issues
-
-* `findDOMNode` warning from React-Quill is harmless — can ignore.
-* Browser console may show **chrome-extension://invalid** errors due to extensions — also harmless.
-* React 18 is required; make sure React and React-DOM versions match.
-
----
-
-## 📦 Dependencies
-
-### Backend
-
-```json
-"dependencies": {
-  "cors": "^2.8.5",
-  "dotenv": "^16.0.3",
-  "express": "^4.18.2",
-  "mongoose": "^7.0.5",
-  "socket.io": "^4.7.0"
-}
-```
-
-### Frontend
-
-```json
-"dependencies": {
-  "react": "^18.3.1",
-  "react-dom": "^18.3.1",
-  "react-quill": "^2.0.0",
-  "socket.io-client": "^4.7.0",
-  "@fortawesome/react-fontawesome": "^0.2.0",
-  "@fortawesome/free-solid-svg-icons": "^6.5.0"
-}
-```
-
----
-
-## 🎯 Future Improvements
-
-* Add **dark mode toggle**.
-* Add **user cursor presence** to see where others are typing.
-* Versioning / document history.
-* Deploy on **Vercel / Render / Heroku** with MongoDB Atlas.
-
----
-
-## 📌 License
-
-MIT License © 2025
-
+Tannu Ghangas – BCA Student, Full Stack Developer
