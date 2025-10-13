@@ -1,70 +1,145 @@
-# Getting Started with Create React App
+COMPANY: CODTECH IT SOLUTIONS
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+NAME: TANNU
 
-## Available Scripts
+INTERN ID: CT04DY2558
 
-In the project directory, you can run:
+DOMAIN: FULL STACK WEB DEVELOPMENT
 
-### `npm start`
+DURATION: 4 WEEKS
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+MENTOR: NEELA SANTOSH
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### `npm run build`
+🌦️ React Weather App
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+A modern, responsive Weather Application built with React and the Open-Meteo API.
+It provides real-time weather updates, hourly temperature charts, theme switching (light/dark), multi-language support, and unit conversion (Celsius/Fahrenheit) — all in a clean, minimal UI.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+🚀 Features
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+✅ Live Weather Data – Fetches current weather, hourly forecast, sunrise/sunset info.
+✅ Search by City – Type any city to get instant weather updates.
+✅ Interactive Charts – Visualize hourly temperatures using Chart.js.
+✅ Dark/Light Theme – Toggle themes with one click.
+✅ Multi-Language Support – Choose between English, Hindi, and French.
+✅ Metric/Imperial Units – Switch between °C/km/h and °F/mph.
+✅ Responsive Design – Works seamlessly on desktop and mobile.
+✅ LocalStorage Theme Memory – Remembers your theme preferences.
 
-### `npm run eject`
+🧩 Tech Stack
+Category	Technologies Used
+Frontend Framework	React.js
+Charts & Visualization	Chart.js + react-chartjs-2
+Styling	CSS3
+API Provider	Open-Meteo Weather API
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Language & Units	Multi-language + Metric/Imperial toggle
+🛠️ Installation & Setup
+1️⃣ Clone the repository
+git clone https://github.com/yourusername/react-weather-app.git
+cd react-weather-app
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2️⃣ Install dependencies
+npm install
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3️⃣ Start the development server
+npm start
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+4️⃣ Open in your browser
 
-## Learn More
+Navigate to 👉 http://localhost:3000
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+🌍 API Reference
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+This app uses the Open-Meteo API for weather data.
 
-### Code Splitting
+Weather API:
+https://api.open-meteo.com/v1/forecast
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Geocoding API (for city search):
+https://geocoding-api.open-meteo.com/v1/search
 
-### Analyzing the Bundle Size
+Example API Call:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+https://api.open-meteo.com/v1/forecast?latitude=40.71&longitude=-74.0&current_weather=true&hourly=temperature_2m,windspeed_10m&daily=sunrise,sunset&timezone=auto
 
-### Making a Progressive Web App
+📂 Folder Structure
+react-weather-app/
+├── src/
+│   ├── App.js            # Main app component
+│   ├── styles.css        # Styling for the app
+│   ├── index.js          # React entry point
+│   └── components/       # (Optional) Modular components
+├── public/
+│   ├── index.html
+│   └── favicon.ico
+├── package.json
+└── README.md
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+⚙️ Core Components
+Component	Description
+HomePage	Search and display current weather info
+ChartsPage	Shows hourly temperature chart
+SettingsPage	Toggle theme, language, and unit system
+AboutPage	App info and credits
+App.js	Handles routing, state, and layout
+🌈 How It Works
 
-### Advanced Configuration
+App loads default coordinates (New York by default).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Fetches weather data from Open-Meteo API.
 
-### Deployment
+Displays current weather info and forecast chart.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+You can:
 
-### `npm run build` fails to minify
+🔍 Search new cities
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+🌗 Switch themes
+
+🌐 Change languages
+
+🔄 Toggle between °C ↔ °F
+
+🧪 Example Usage
+
+Type "Delhi" in the search bar → Hit Search → See weather details.
+
+Go to Charts → View hourly temperature trends.
+
+In Settings, switch to Dark Mode or change Language to Hindi.
+
+Check About for app info.
+
+🎨 UI Preview
+
+Pages:
+
+🏠 Home – Search & Current Weather
+
+📈 Charts – Hourly Forecast
+
+⚙️ Settings – Customize Preferences
+
+ℹ️ About – App Info
+
+🧑‍💻 Developer Notes
+
+Save your API responses locally for faster reloads (optional).
+
+Can be extended with geolocation-based auto-detection.
+
+Supports further localization and new units (like m/s, K).
+
+📜 License
+
+This project is open-source under the MIT License
+.
+
+👩‍💻 Author
+
+Developed by: Tannu Ghangas
+📧 Feel free to connect for collaboration or suggestions!
