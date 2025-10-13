@@ -11,7 +11,7 @@ DURATION: 4 WEEKS
 MENTOR: NEELA SANTOSH
 
 
-
+<img width="1280" height="800" alt="Image" src="https://github.com/user-attachments/assets/35aa9100-75bd-4af3-ad0e-f1ca48f6fe4c" />
 
 🌦️ React Weather App
 
