@@ -12,6 +12,12 @@ MENTOR: NEELA SANTOSH
 
 
 <img width="1280" height="800" alt="Image" src="https://github.com/user-attachments/assets/35aa9100-75bd-4af3-ad0e-f1ca48f6fe4c" />
+<img width="1280" height="800" alt="Image" src="https://github.com/user-attachments/assets/84cf3eab-586f-4299-95d8-a9c31815a798" />
+
+
+<img width="1280" height="800" alt="Image" src="https://github.com/user-attachments/assets/776e2006-b017-4191-a68d-6b50190fe906" />
+
+<img width="1280" height="800" alt="Image" src="https://github.com/user-attachments/assets/94b7cf57-3748-4d35-9923-a3f8fd023d89" />
 
 🌦️ React Weather App
 
