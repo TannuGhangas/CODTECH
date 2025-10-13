@@ -10,7 +10,11 @@ DURATION: 4 WEEKS
 
 MENTOR: NEELA SANTOSH
 
+<img width="1280" height="800" alt="Image" src="https://github.com/user-attachments/assets/058305dd-21ed-4dc0-8569-e357a415a87e" />
 
+<img width="540" height="1160" alt="Image" src="https://github.com/user-attachments/assets/c7c89798-e4bd-40ce-a686-a092ccf75a7a" />
+
+<img width="540" height="1164" alt="Image" src="https://github.com/user-attachments/assets/73c3fc45-90c8-475c-b52d-79d5c51f90d1" />
 
 # Real-Time Chat Application (CODTECH Project)
 
