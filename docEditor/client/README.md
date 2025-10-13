@@ -10,7 +10,7 @@ DURATION: 4 WEEKS
 
 MENTOR: NEELA SANTOSH
 
-
+<img width="2774" height="1622" alt="Image" src="https://github.com/user-attachments/assets/b91fa902-3dcc-4ed8-b588-3ee1d5de66e6" />
 
 📝 Real-Time Doc Editor
 
