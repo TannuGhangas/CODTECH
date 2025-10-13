@@ -11,6 +11,8 @@ DURATION: 4 WEEKS
 MENTOR: NEELA SANTOSH
 
 
+<img width="393" height="601" alt="Image" src="https://github.com/user-attachments/assets/1fbe1933-a640-4650-b028-27c7ffe2a773" />
+
 
 # ⏱ Time Tracker & Productivity Analytics (Chrome Extension)
 
