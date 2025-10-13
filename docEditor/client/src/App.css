@@ -1,0 +1,126 @@
+/* Import a modern, legible font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Source+Code+Pro:wght@400&display=swap');
+
+/* Global Reset & Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif; /* Clean, modern body font */
+    background-color: #f0f2f5; /* Very light, soft gray background */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Main Application Layout --- */
+.app-main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* --- Header & Title Bar --- */
+.app-header {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding: 15px 0;
+}
+
+.app-title {
+    font-size: 1.8rem;
+    color: #1e3a8a; /* A professional blue */
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.app-title span {
+    font-size: 2rem;
+}
+
+/* --- Connection Status Indicator --- */
+.connection-status {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.connection-status.connected {
+    background-color: #d1fae5; /* Light green */
+    color: #065f46; /* Dark green text */
+}
+
+.connection-status.disconnected {
+    background-color: #fee2e2; /* Light red */
+    color: #991b1b; /* Dark red text */
+}
+
+/* --- Editor Container (Main Content) --- */
+.editor-main-content {
+    flex-grow: 1;
+    width: 100%;
+    max-width: 1000px;
+    padding-bottom: 20px;
+}
+
+.editor-panel {
+    /* The core of the hifi design: a clean, elevated surface */
+    background: #ffffff;
+    border-radius: 12px;
+    /* Soft, modern shadow for depth */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 10px 20px rgba(0, 0, 0, 0.08); 
+    height: 70vh; /* Takes up a good portion of the viewport height */
+    min-height: 400px;
+    overflow: hidden;
+    border: 1px solid #e5e7eb; /* Subtle border */
+}
+
+/* --- Textarea Styling --- */
+.realtime-textarea {
+    width: 100%;
+    height: 100%;
+    padding: 30px;
+    font-size: 16px;
+    line-height: 1.6;
+    border: none;
+    outline: none;
+    resize: none;
+    
+    /* Font chosen for an 'editor' or 'document' feel */
+    font-family: 'Source Code Pro', monospace; 
+    color: #2c3e50; /* Darker text for readability */
+    caret-color: #1e3a8a; /* Custom cursor color */
+    
+    /* Remove default scrollbar styling in some browsers */
+    scrollbar-width: thin;
+    scrollbar-color: #ccc #f0f0f0;
+}
+
+.realtime-textarea::placeholder {
+    color: #9ca3af; /* Soft, muted placeholder text */
+    font-family: 'Inter', sans-serif; /* Placeholder can use the body font */
+    opacity: 1; /* Standardize opacity */
+}
+
+/* --- Footer --- */
+.app-footer {
+    margin-top: 20px;
+    padding: 10px;
+    color: #9ca3af;
+    font-size: 0.8rem;
+    text-align: center;
+    width: 100%;
+}

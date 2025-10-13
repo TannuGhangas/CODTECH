@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "Time Tracker & Productivity Analytics",
+    "version": "1.0",
+    "description": "Track how much time you spend on different websites.",
+    "permissions": ["tabs", "storage"],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "action": {
+      "default_popup": "popup.html"
+    }
+  }
+  
